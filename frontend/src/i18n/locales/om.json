@@ -1,0 +1,253 @@
+{
+  "meta": {
+    "title": "GROUPWARE — Waltajjii Tumsa Fageenyaa, Itti Gaafatamummaa fi Madaallii Ofumaan",
+    "description": "Waltajjii bulchiinsa pirojektii garee Yuunivarsiitii Amboo fi madaallii dhuunfaa ragaa irratti hundaa'e."
+  },
+  "brand": {
+    "name": "GROUPWARE",
+    "institution": "Yuunivarsiitii Amboo · Kutaa IT",
+    "tagline": "Haqummaan ragaan safarama."
+  },
+  "nav": {
+    "home": "Fuula Duraa",
+    "about": "Waa'ee Keenya",
+    "workflow": "Akkaataa Hojii",
+    "showcase": "Agarsiisa",
+    "team": "Garee Keenya",
+    "faq": "Gaaffilee",
+    "signIn": "Seeni",
+    "openDashboard": "Daashboordii Bani",
+    "apiOnline": "API Qophaa'aa",
+    "apiOffline": "API Cufaa"
+  },
+  "hero": {
+    "eyebrow": "YUUNIVARSIITII AMBOO · GROUPWARE",
+    "title": "Haqummaan ragaan safarama",
+    "subtitle": "Bulchiinsa Propose–Approve–Commit hiriyootaan mirkanaa'uu fi madaallii dhuunfaa ofumaan hojjetamuun pirojektii garee keessatti haqummaa mirkaneessa.",
+    "primaryCta": "Waltajjii Bani",
+    "secondaryCta": "GROUPWARE Baradhu"
+  },
+  "about": {
+    "eyebrow": "WAA'EE GROUPWARE",
+    "title": "Itti gaafatamummaa jijjiirama hunda keessatti ijaarame",
+    "p1": "Pirojektiin garee aadaa eenyu akka hojjete osoo hin adda baasin barattoota hundaaf qabxii walqixa kenna. GROUPWARE tumsa garee iftoominaa fi itti gaafatamummaa qabu uuma.",
+    "p2": "Barattoonni faayilii waliinii kallattiin osoo hin jijjiirin yaada fooyya'insaa dhiyeessu, miseensonni sagalee caalmaan murteessu, barsiisonnis ragaa mirkaneessanii qabxii haqa qabeessa shallagu.",
+    "highlights": [
+      "Wal-jijjiirraa PostgreSQL tiin hojii waliinii balleessuu irraa eeguu",
+      "Sagalee caalmaa dhiyeessaa yaadaa hin dabalannedhaan murteessuu",
+      "Qabxii maxxanfame kan hin jijjiirre Snapshot dhaabbataa"
+    ]
+  },
+  "stats": {
+    "eyebrow": "LAKKOOFSOTAAN",
+    "title": "Iftoominni hojiin safarama",
+    "subtitle": "Yaadni fooyya'insaa, sagaleen, mirkaneessii fi qabxiin hundi qulqullina barnootaaf ni galmaa'a.",
+    "items": [
+      {
+        "value": "100%",
+        "label": "Jijjiirama Hordofamu",
+        "desc": "Jijjiiramni pirojektii hundi gamaaggama hiriyootaa fi to'annoo gosaatiin darba."
+      },
+      {
+        "value": "2",
+        "label": "Utubaawwan Ijoo",
+        "desc": "Bulchiinsa Propose–Approve–Commit fi madaallii ofumaan ragaa irratti hundaa'e."
+      },
+      {
+        "value": "3",
+        "label": "Gaheewwan Barnootaa",
+        "desc": "Bakka hojii addaa Barattootaaf, Barsiisotaaf fi Bulchitoota Sirnaatiif."
+      },
+      {
+        "value": "3",
+        "label": "Afaanota",
+        "desc": "Deeggarsa guutuu Afaan Ingilizii, Afaan Oromoo fi Amaariffaan."
+      }
+    ]
+  },
+  "whyUs": {
+    "eyebrow": "MAALIIF NU FILATTU",
+    "title": "Waltajjii haqummaaf qophaa'e",
+    "subtitle": "Wanti GROUPWARE keessa jiru hundi carraaqqiin akka mul'atu, murtiin dimokiraatawaa fi madaalliin amansiisaa akka ta'uuf hojjetame.",
+    "cta": "Akkaataa Hojii Ilaali",
+    "items": [
+      {
+        "tag": "Bulchiinsa",
+        "title": "Propose–Approve–Commit",
+        "desc": "Barataan kamiyyuu hojii mirkanaa'e kallattiin jijjiiruu hin danda'u. Sagaleen caalmaa fi sakatta'insi wal-dhabdee gosa hunda eega."
+      },
+      {
+        "tag": "Ragaa",
+        "title": "Gumaacha Mirkanaa'e Qofa",
+        "desc": "Baay'inni gochaa qofti qabxii hin dabalu. Barsiisonni ragaa erga mirkaneessanii booda qofa qabxiif lakkaa'ama."
+      },
+      {
+        "tag": "Sirrummaa",
+        "title": "Qooddii Qabxii Sirrii",
+        "desc": "Ida'amni qabxii dhuunfaa barattootaa qabxii olaanaa ramadame waliin sirriitti akka wal-simu godha."
+      },
+      {
+        "tag": "Afaan 3",
+        "title": "Afaan Keessaniin Fayyadamaa",
+        "desc": "Yuunivarsiitii Ambootti Afaan Ingilizii, Afaan Oromoo fi Amaariffaan qophaa'e."
+      }
+    ]
+  },
+  "workflow": {
+    "eyebrow": "AKKAATAA HOJII",
+    "title": "Utubaawwan lamaan waliin hojjetan",
+    "subtitle": "Adeemsa bulchiinsaa fi madaallii ofumaan ilaaluuf filadhu.",
+    "tabGovernance": "Utubaa 1: Propose–Approve–Commit",
+    "tabAssessment": "Utubaa 2: Madaallii Ofumaan",
+    "governanceSteps": [
+      {
+        "title": "1. Yaada Fooyya'insaa Addaa",
+        "desc": "Barattoonni daataa bu'uuraa osoo hin tuqin yaada jijjiiramaa dhiyeessu."
+      },
+      {
+        "title": "2. Sagalee Caalmaa",
+        "desc": "Miseensonni mirga qaban (dhiyeessaa malee) yeroo tokko sagalee kennu."
+      },
+      {
+        "title": "3. Galmee Dhaabbataa",
+        "desc": "PostgreSQL wal-dhabdee gosa sakatta'ee gosa haaraa ni galmeessa."
+      }
+    ],
+    "assessmentSteps": [
+      {
+        "title": "1. Galmee Sochii Amanamaa",
+        "desc": "Sochiiwwan sirnaan amanaman qofti kaadhimamaa gumaachaa ta'u."
+      },
+      {
+        "title": "2. Mirkaneessa Barsiisaa",
+        "desc": "Barsiisonni ragaa qoratanii ELIGIBLE ykn REJECTED godhanii galmeessu."
+      },
+      {
+        "title": "3. Snapshot Hin Jijjiiramne",
+        "desc": "Qabxiin maxxanfame jijjiirama imaammataa gara fuulduraatiin hin tuqamu."
+      }
+    ]
+  },
+  "showcase": {
+    "eyebrow": "AGARSIISA WALTAJJII",
+    "title": "Gahee hundaaf iftoominaaf ijaarame",
+    "subtitle": "Fuulota dhugaa Daashboordii Barataa, Yaada Fooyya'insaa, Mirkaneessa Barsiisaa fi Odiitii Bulchaa ilaali.",
+    "tabs": [
+      {
+        "id": "student",
+        "label": "Daashboordii Barataa",
+        "caption": "Gabatee dorgommii gumaacha mirkanaa'ee fi sochii garee.",
+        "image": "/screenshots/student-dashboard.png"
+      },
+      {
+        "id": "proposal",
+        "label": "Yaada fi Sagalee",
+        "caption": "Garaagarummaa jijjiiramaa fi to'annoo sagalee hiriyootaa.",
+        "image": "/screenshots/proposal-details.png"
+      },
+      {
+        "id": "validation",
+        "label": "Mirkaneessa Ragaa",
+        "caption": "Tarree mirkaneessa gumaachaa barsiisaa sababa waliin.",
+        "image": "/screenshots/instructor-validation.png"
+      },
+      {
+        "id": "assessment",
+        "label": "Madaallii Ofumaan",
+        "caption": "Shallaggii qabxii, maxxansa snapshot fi irra deebii madaallii.",
+        "image": "/screenshots/instructor-assessments.png"
+      },
+      {
+        "id": "admin",
+        "label": "Bulchaa fi Odiitii",
+        "caption": "Bulchiinsa fayyadamtootaa fi galmee odiitii sirnaa.",
+        "image": "/screenshots/admin-dashboard.png"
+      }
+    ]
+  },
+  "team": {
+    "eyebrow": "GAREE KEENYA",
+    "title": "Barattoota GROUPWARE duuba jiran",
+    "subtitle": "Garee misoomaa Kutaa Saayinsii Odeeffannoo Yuunivarsiitii Amboo.",
+    "members": [
+      { "name": "Caaltuu Gammachuu", "role": "Hogganaa Pirojektii fi Arkiteekcharii" },
+      { "name": "Daawit Taaddasaa", "role": "Injiinera Baak-Endii fi Daataabeezii" },
+      { "name": "Elenii Mokonnin", "role": "Firoont-Endii fi Sirna Dizaayinii" },
+      { "name": "Fikaaduu Baqqalaa", "role": "Qulqullina, Nageenyaa fi Qorannoo" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "YAADA BARNOOTAA",
+    "title": "Barattootaa fi barsiisotaan kan amaname",
+    "items": [
+      {
+        "quote": "Yeroo jalqabaaf eenyu akka dhiyeesse, gamaaggame fi mirkaneesse arguun qabxii dhuunfaa ragaan deeggaruu danda'eera.",
+        "author": "Dr. Abbabaa Biqilaa",
+        "role": "Barsiisaa Olaanaa, Kutaa IT"
+      },
+      {
+        "quote": "Sagaleen caalmaa garee keenya keessatti jijjiirama tasaafi hayyama malee godhamu dhaabsiseera.",
+        "author": "Caaltuu Gammachuu",
+        "role": "Hogganaa Garee Alpha"
+      },
+      {
+        "quote": "Dhibbeentaan gumaacha koo mirkanaa'ee ifatti mul'achuun miseensonni hundi akka hirmaatan kakaaseera.",
+        "author": "Daawit Taaddasaa",
+        "role": "Barataa Waggaa 4ffaa IT"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "GAAFFILEE",
+    "title": "Gaaffilee Yeroo Baay'ee Gaafataman",
+    "items": [
+      {
+        "q": "Barattoonni maaliif elementii pirojektii mirkanaa'e kallattiin jijjiiruu hin danda'an?",
+        "a": "Jijjiiramni kallattii eenyu akka hojjete dhoksa. Jijjiiramni hundi Propose–Approve–Commit keessa darbuu qaba."
+      },
+      {
+        "q": "Barattoonni jijjiirama xixiqqoo baay'isuun qabxii dabaluu danda'uu?",
+        "a": "Hin danda'an. Baay'inni sochii qabxii hin kennu; barsiisonni ragaa erga mirkaneessanii qofa lakkaa'ama."
+      },
+      {
+        "q": "Qabxiin erga maxxanfamee booda ulfaatinni madaallii yoo jijjiirame maal ta'a?",
+        "a": "Qabxiin maxxanfame Snapshot hin jijjiiramne keessatti waan kuufamuuf jijjiiramni gara fuulduraa qabxii darbe hin tuqu."
+      }
+    ]
+  },
+  "installApp": {
+    "eyebrow": "APPII BUUFADHU",
+    "title": "GROUPWARE kallattiin gara daashboordii keetti bani",
+    "subtitle": "Appii PWA GROUPWARE kompiitara ykn bilbila kee irratti buufadhu. Kallattiin gara seensa fi daashboordii keetti si geessa, yeroo interneetiin hin jirre daataa murtaa'aa ni kuusa.",
+    "features": [
+      "Kallattiin gara daashboordii Barataa fi Barsiisaa seena",
+      "Kuufama ismaartii haaromsa ofumaan waliin",
+      "Yeroo interneetiin addaan citu ni hojjeta"
+    ],
+    "installBtn": "Appii Buufadhu",
+    "installedBtn": "Appiin Buufameera",
+    "openAppBtn": "Appii Bani",
+    "studentPreview": "Waltajjii Barataa",
+    "instructorPreview": "To'annoo Barsiisaa",
+    "installedTitle": "GROUPWARE Buufameera",
+    "installedDesc": "Amma kallattiin iskiriinii bilbilaa ykn kompiitaraa irraa banuu dandeessa.",
+    "manualTitle": "Menu Biraawuzaraatiin Buufadhu",
+    "manualDesc": "Filannoo Install / Add to Home Screen biraawuzara keetii fayyadami ykn Open App tuqi."
+  },
+  "cta": {
+    "title": "Hojii garee haqa qabeessaa fi iftoominaaf qophooftee?",
+    "subtitle": "Bakka hojii pirojektii keetii seenuuf herrega Yuunivarsiitii Ambootti fayyadami.",
+    "primary": "Waltajjii Bani",
+    "secondary": "Agarsiisa Ilaali"
+  },
+  "footer": {
+    "description": "Bulchiinsa tumsa fageenyaa, mirkaneessa ragaa fi madaallii dhuunfaa ofumaan waltajjii tokkotti.",
+    "quickLinksTitle": "Geessituuwwan saffisaa",
+    "stayInLoop": "Odeeffannoo argadhu",
+    "newsletterDesc": "Oduu fi fooyya'insa waltajjichaa argadhu.",
+    "emailPlaceholder": "Teessoo imeelii",
+    "subscribedToast": "Odeeffannoo GROUPWARE tiif galmoofteetta.",
+    "copyright": "© 2026 GROUPWARE · Yuunivarsiitii Amboo. Mirgi hundi seeraan eegama.",
+    "developedBy": "Kan qophaa'ee fi ijaarame"
+  }
+}

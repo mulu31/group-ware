@@ -1,0 +1,253 @@
+{
+  "meta": {
+    "title": "GROUPWARE — Remote Collaboration, Accountability & Automated Assessment",
+    "description": "Ambo University's academic group collaboration governance and evidence-based automated assessment platform."
+  },
+  "brand": {
+    "name": "GROUPWARE",
+    "institution": "Ambo University · Dept. of IT",
+    "tagline": "Fairness measured in evidence."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "workflow": "How It Works",
+    "showcase": "Showcase",
+    "team": "Team",
+    "faq": "FAQ",
+    "signIn": "Sign In",
+    "openDashboard": "Open Dashboard",
+    "apiOnline": "API Online",
+    "apiOffline": "API Offline"
+  },
+  "hero": {
+    "eyebrow": "AMBO UNIVERSITY · GROUPWARE",
+    "title": "Fairness measured in evidence",
+    "subtitle": "Peer-reviewed Propose–Approve–Commit governance and automated individual assessment that eliminates free-riding in academic group projects.",
+    "primaryCta": "Launch Portal",
+    "secondaryCta": "Discover GROUPWARE"
+  },
+  "about": {
+    "eyebrow": "ABOUT GROUPWARE",
+    "title": "Accountability built into every commit",
+    "p1": "Traditional group projects often award identical marks to every student regardless of who did the work. GROUPWARE transforms team collaboration into a transparent, auditable process.",
+    "p2": "Students propose changesets rather than silently overwriting shared files, peers vote under strict-majority rules, and instructors validate real contribution evidence before automated mark calculation.",
+    "highlights": [
+      "Zero silent overwrites via versioned PostgreSQL transactions",
+      "Strict-majority peer voting excluding the proposal creator",
+      "Immutable assessment snapshots preserving grading history"
+    ]
+  },
+  "stats": {
+    "eyebrow": "BY THE NUMBERS",
+    "title": "Accountability measured in transparency",
+    "subtitle": "Every proposal, peer vote, validation, and grade snapshot is preserved for academic integrity.",
+    "items": [
+      {
+        "value": "100%",
+        "label": "Traceable Commits",
+        "desc": "Every shared project modification passes through peer review and atomic versioned commits."
+      },
+      {
+        "value": "2",
+        "label": "Core Pillars",
+        "desc": "Propose–Approve–Commit governance paired with evidence-based automated assessment."
+      },
+      {
+        "value": "3",
+        "label": "Academic Roles",
+        "desc": "Dedicated workspaces for Students, Instructors, and System Administrators."
+      },
+      {
+        "value": "3",
+        "label": "Languages",
+        "desc": "Full landing experience in English, Afaan Oromoo, and Amharic."
+      }
+    ]
+  },
+  "whyUs": {
+    "eyebrow": "WHY CHOOSE US",
+    "title": "A platform designed around fairness",
+    "subtitle": "Everything in GROUPWARE is engineered so effort is visible, decisions are democratic, and grading is defensible.",
+    "cta": "Explore the Workflow",
+    "items": [
+      {
+        "tag": "Governance",
+        "title": "Propose–Approve–Commit",
+        "desc": "No student can unilaterally overwrite committed work. Strict-majority peer approval and conflict checks protect every version."
+      },
+      {
+        "tag": "Evidence",
+        "title": "Validated Contributions Only",
+        "desc": "Raw activity counts never inflate grades. Instructors review supporting evidence before work becomes eligible for scoring."
+      },
+      {
+        "tag": "Precision",
+        "title": "Decimal-Safe Mark Distribution",
+        "desc": "Powered by decimal.js and largest-remainder rounding so individual student marks always sum exactly to the assignment maximum."
+      },
+      {
+        "tag": "Trilingual",
+        "title": "Accessible in Your Language",
+        "desc": "Built for Ambo University with full trilingual support across English, Afaan Oromoo, and Amharic."
+      }
+    ]
+  },
+  "workflow": {
+    "eyebrow": "HOW IT WORKS",
+    "title": "Two pillars working in harmony",
+    "subtitle": "Switch between governance and automated grading to inspect the enforced backend pipeline.",
+    "tabGovernance": "Pillar 1: Propose–Approve–Commit",
+    "tabAssessment": "Pillar 2: Automated Assessment",
+    "governanceSteps": [
+      {
+        "title": "1. Isolated Proposal",
+        "desc": "Students submit CREATE, UPDATE, or DELETE changesets referencing baseProjectVersion without mutating master data."
+      },
+      {
+        "title": "2. Strict-Majority Voting",
+        "desc": "Eligible peers (creator excluded) vote once per proposal. Impossible-to-pass proposals reject early."
+      },
+      {
+        "title": "3. Atomic Versioned Commit",
+        "desc": "Row-locked PostgreSQL transactions detect stale versions (CONFLICTED) or commit a new ProjectVersion atomically."
+      }
+    ],
+    "assessmentSteps": [
+      {
+        "title": "1. Trusted Activity Capture",
+        "desc": "Only backend workflows generate ActivityEvents linked 1:1 to PENDING ContributionRecords."
+      },
+      {
+        "title": "2. Instructor Validation",
+        "desc": "Instructors review evidence in the queue and record immutable ELIGIBLE or REJECTED decisions."
+      },
+      {
+        "title": "3. Immutable Snapshots",
+        "desc": "Published assessments freeze policy weights, inputs, and outputs so future changes never alter past marks."
+      }
+    ]
+  },
+  "showcase": {
+    "eyebrow": "PLATFORM SHOWCASE",
+    "title": "Built for clarity across every role",
+    "subtitle": "Explore real workspaces from the Student Portal, Proposal Diff Viewer, Instructor Console, and Admin Audit Log.",
+    "tabs": [
+      {
+        "id": "student",
+        "label": "Student Portal",
+        "caption": "Live Team Portal with Recharts validated contribution leaderboard and proposal outcomes.",
+        "image": "/screenshots/student-dashboard.png"
+      },
+      {
+        "id": "proposal",
+        "label": "Proposal & Voting",
+        "caption": "Side-by-side changeset diff viewer with strict-majority peer voting controls.",
+        "image": "/screenshots/proposal-details.png"
+      },
+      {
+        "id": "validation",
+        "label": "Evidence Queue",
+        "caption": "Instructor validation queue with mandatory justification before grading credit.",
+        "image": "/screenshots/instructor-validation.png"
+      },
+      {
+        "id": "assessment",
+        "label": "Automated Grading",
+        "caption": "Decimal-safe mark calculation, immutable snapshot publishing, and reassessment.",
+        "image": "/screenshots/instructor-assessments.png"
+      },
+      {
+        "id": "admin",
+        "label": "Admin & Audit",
+        "caption": "System administration overview with user statistics and append-only audit trail.",
+        "image": "/screenshots/admin-dashboard.png"
+      }
+    ]
+  },
+  "team": {
+    "eyebrow": "OUR TEAM",
+    "title": "The students behind GROUPWARE",
+    "subtitle": "Ambo University Department of Information Technology engineering team.",
+    "members": [
+      { "name": "Chaltu Gemechu", "role": "Project Lead & Architecture" },
+      { "name": "Dawit Tadesse", "role": "Backend & Database Engineer" },
+      { "name": "Eleni Mekonnen", "role": "Frontend & Design System" },
+      { "name": "Fikadu Bekele", "role": "QA, Security & E2E Testing" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "ACADEMIC FEEDBACK",
+    "title": "Trusted by students and instructors",
+    "items": [
+      {
+        "quote": "For the first time, I can verify exactly who proposed, reviewed, and committed each milestone—and justify every individual mark with evidence.",
+        "author": "Dr. Abebe Bikila",
+        "role": "Senior Instructor, Dept. of IT"
+      },
+      {
+        "quote": "Strict-majority voting stopped last-minute unilateral overwrites in our capstone group. Everyone reviews before anything commits.",
+        "author": "Chaltu Gemechu",
+        "role": "Group Alpha Team Leader"
+      },
+      {
+        "quote": "Seeing my validated contribution percentage update transparently motivated our whole team to participate consistently.",
+        "author": "Dawit Tadesse",
+        "role": "4th Year IT Student"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Frequently Asked Questions",
+    "items": [
+      {
+        "q": "Why can't students edit committed project elements directly?",
+        "a": "Direct edits hide individual authorship and risk silent overwrites. Every modification goes through Propose–Approve–Commit with strict-majority peer voting."
+      },
+      {
+        "q": "Can students inflate their score by spamming trivial edits?",
+        "a": "No. Raw activity events are never directly graded. Instructors validate contribution evidence before any record becomes ELIGIBLE."
+      },
+      {
+        "q": "What happens if grading weights change after publication?",
+        "a": "Published marks are frozen inside an immutable AssessmentSnapshot. Future policy edits never retroactively change published student grades."
+      }
+    ]
+  },
+  "installApp": {
+    "eyebrow": "INSTALL APP",
+    "title": "Launch GROUPWARE straight to your dashboard",
+    "subtitle": "Install the GROUPWARE Progressive Web App on desktop or mobile. Opens directly into your sign-in and dashboard workspace, caches key assets for offline resilience, and updates automatically when online.",
+    "features": [
+      "Direct launch into Student & Instructor dashboards",
+      "Smart caching with automatic background updates",
+      "Offline resilience when campus Wi-Fi drops"
+    ],
+    "installBtn": "Install App",
+    "installedBtn": "App Installed",
+    "openAppBtn": "Open App",
+    "studentPreview": "Student Portal",
+    "instructorPreview": "Instructor Oversight",
+    "installedTitle": "GROUPWARE Installed",
+    "installedDesc": "You can now launch GROUPWARE directly from your home screen or app drawer.",
+    "manualTitle": "Install via Browser Menu",
+    "manualDesc": "Use your browser's Install / Add to Home Screen option, or click Open App to launch the portal."
+  },
+  "cta": {
+    "title": "Ready for fair, transparent teamwork?",
+    "subtitle": "Sign in with your Ambo University account to access your project workspace.",
+    "primary": "Launch Portal",
+    "secondary": "Explore Showcase"
+  },
+  "footer": {
+    "description": "Remote collaboration governance, evidence validation, and automated individual assessment in one academic platform.",
+    "quickLinksTitle": "Quick links",
+    "stayInLoop": "Stay in the loop",
+    "newsletterDesc": "Receive academic release notes and challenge updates.",
+    "emailPlaceholder": "Email address",
+    "subscribedToast": "Subscribed to GROUPWARE updates.",
+    "copyright": "© 2026 GROUPWARE · Ambo University. All rights reserved.",
+    "developedBy": "Designed and developed by"
+  }
+}
