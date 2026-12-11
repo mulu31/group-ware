@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="gwGrad" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="18" fill="url(#gwGrad)" />
+  <path
+    d="M88 46.5C82.4 39.8 74 36 64 36C47.4 36 34 48.5 34 64C34 79.5 47.4 92 64 92C78.8 92 90.8 82.4 93.2 68H64V58H94V64"
+    stroke="#ffffff"
+    stroke-width="10"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="94" cy="36" r="8" fill="#fbbf24" />
+</svg>

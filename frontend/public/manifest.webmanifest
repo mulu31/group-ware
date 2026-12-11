@@ -1,0 +1,19 @@
+{
+  "name": "GROUPWARE — Academic Collaboration & Assessment",
+  "short_name": "GROUPWARE",
+  "description": "Remote collaboration governance, evidence validation, and automated individual assessment.",
+  "start_url": "/login",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#4f46e5",
+  "background_color": "#f4f6fb",
+  "icons": [
+    {
+      "src": "/pwa-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

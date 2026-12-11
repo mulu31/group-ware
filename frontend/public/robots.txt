@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /instructor/
+Disallow: /student/
+
+Sitemap: https://groupware.ambou.edu.et/sitemap.xml
