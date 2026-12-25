@@ -8,24 +8,38 @@ import { errorHandler, notFoundHandler } from './middleware/errorHandler.js';
 
 export function createApp(): Express {
   const app = express();
-  const allowedOrigins = env.FRONTEND_URL.split(',')
-    .map((o) => o.trim())
+  const configuredOrigins = env.FRONTEND_URL.split(',')
+    .map((o) => o.trim().replace(/\/+$/, ''))
     .filter(Boolean);
+  const allowedOrigins = new Set<string>([
+    ...configuredOrigins,
+    'https://group-ware-theta.vercel.app',
+    'http://localhost:5170',
+  ]);
+
+  const corsOptions: cors.CorsOptions = {
+    origin: (origin, callback) => {
+      if (!origin) {
+        callback(null, true);
+        return;
+      }
+      const cleanOrigin = origin.replace(/\/+$/, '');
+      if (allowedOrigins.has(cleanOrigin)) {
+        callback(null, true);
+      } else {
+        callback(null, false);
+      }
+    },
+    credentials: true,
+    methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
+    allowedHeaders: ['Content-Type', 'Authorization'],
+    optionsSuccessStatus: 204,
+  };
 
   app.set('trust proxy', 1);
   app.use(helmet());
-  app.use(
-    cors({
-      origin: (origin, callback) => {
-        if (!origin || allowedOrigins.includes(origin)) {
-          callback(null, true);
-        } else {
-          callback(new Error('Origin not allowed by CORS'));
-        }
-      },
-      credentials: true,
-    })
-  );
+  app.use(cors(corsOptions));
+  app.options('/{*splat}', cors(corsOptions));
   app.use(express.json({ limit: '1mb' }));
   app.use(cookieParser());
 
