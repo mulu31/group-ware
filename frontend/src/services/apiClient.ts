@@ -1,4 +1,10 @@
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:4001/api/v1';
+export function resolveApiBaseUrl(): string {
+  const raw = (import.meta.env.VITE_API_URL || 'http://localhost:4001/api/v1').trim();
+  const clean = raw.replace(/\/+$/, '');
+  return clean.endsWith('/api/v1') ? clean : `${clean}/api/v1`;
+}
+
+const API_BASE_URL = resolveApiBaseUrl();
 
 export interface ApiResponse<T = unknown> {
   success: boolean;
